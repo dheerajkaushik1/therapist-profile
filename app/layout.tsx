@@ -21,8 +21,8 @@ const gopherLike = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Lilac Template",
-  description: "A cloned web page made with Next.js and Tailwind CSS",
+  title: "Dr. Maya Reynolds, PsyD | Anxiety & Trauma Therapist in Santa Monica, CA",
+  description: "Dr. Maya Reynolds, PsyD is a licensed clinical psychologist in Santa Monica, California, specializing in anxiety, trauma, burnout, and EMDR therapy for high-achieving adults. In-person and telehealth sessions available.",
 };
 
 export default function RootLayout({
